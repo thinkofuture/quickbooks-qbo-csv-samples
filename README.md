@@ -87,4 +87,4 @@ All converters run strictly client-side with zero outbound file uploads:
 
 ## License
 
-MIT
+MITNC-1.0
